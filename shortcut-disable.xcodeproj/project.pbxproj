@@ -10,9 +10,22 @@
 		E95A03FA2F6C510E001AF7F1 /* shortcut-disable.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "shortcut-disable.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E95A04092F6C5421001AF7F1 /* Exceptions for "shortcut-disable" folder in "shortcut-disable" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E95A03F92F6C510E001AF7F1 /* shortcut-disable */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		E95A03FC2F6C510E001AF7F1 /* shortcut-disable */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E95A04092F6C5421001AF7F1 /* Exceptions for "shortcut-disable" folder in "shortcut-disable" target */,
+			);
 			path = "shortcut-disable";
 			sourceTree = "<group>";
 		};
@@ -259,6 +272,8 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "shortcut-disable/Info.plist";
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -291,6 +306,8 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "shortcut-disable/Info.plist";
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
